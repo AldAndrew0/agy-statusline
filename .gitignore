@@ -1,0 +1,12 @@
+last-payload.json
+*.bak
+.DS_Store
+Thumbs.db
+node_modules/
+GEMINI.md
+AGENTS.md
+.antigravityignore
+.geminiignore
+.gemini/
+.agents/
+.agent/
