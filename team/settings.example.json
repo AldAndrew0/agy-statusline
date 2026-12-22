@@ -1,0 +1,10 @@
+{
+  "model": "Orchestrator (Neon)",
+  "statusLine": {
+    "type": "command",
+    "command": "node C:/Users/<TUO_UTENTE>/.gemini/antigravity-cli/statusline.mjs",
+    "enabled": true,
+    "padding": 0,
+    "stack_with_default": false
+  }
+}

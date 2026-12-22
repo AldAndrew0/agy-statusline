@@ -4,6 +4,7 @@ last-payload.json
 Thumbs.db
 node_modules/
 GEMINI.md
+!team/agents/gemini.md
 AGENTS.md
 .antigravityignore
 .geminiignore

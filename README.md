@@ -52,6 +52,29 @@ node install.mjs --uninstall   # Rimuove script e chiave statusLine da settings.
 
 > Su macOS/Linux usa il percorso `/Users/<TUO_UTENTE>/.gemini/antigravity-cli/statusline.mjs` o `/home/<TUO_UTENTE>/.gemini/antigravity-cli/statusline.mjs`. Su Windows evita virgolette interne `\"...\"` nel campo `command`.
 
+## Team (Orchestrator Neon + Gemini Helium)
+
+La repo include anche il setup completo del **Team Zodiacale** pronto da installare sugli altri dispositivi:
+
+- **Modello principale:** `Orchestrator (Neon)` — **Gemini Neon (High)** pianifica in max 5 punti, **Gemini Helium (High)** esegue.
+- **4 subagenti fissi su `Gemini Helium (High)`:** `gemini` (scout read-only), `virgo` (logica/backend), `libra` (UI/asset), `aries` (test/build/git).
+- **Hook CTX al 60%:** `ctx_compact_guard.mjs` avvisa quando lanciare `/compact` (poi ogni `+10%`).
+- **Regole globali:** Zero Fluff, partial read `>=150` righe, team bloccato (non sovrascrive un `~/.gemini/config/GEMINI.md` già presente senza `--force-rules`).
+
+```sh
+# Installa statusline + team completo
+node install.mjs --with-team
+
+# Oppure solo il team (senza toccare statusLine)
+node install.mjs --team-only
+
+# Anteprima senza modifiche / rimozione team
+node install.mjs --with-team --dry-run
+node install.mjs --uninstall --team-only
+```
+
+Dettagli completi e installazione manuale in [team/README.md](team/README.md) e [team/settings.example.json](team/settings.example.json).
+
 ## Anteprima, test e debug
 
 ```sh
